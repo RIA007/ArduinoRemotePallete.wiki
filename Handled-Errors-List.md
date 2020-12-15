@@ -16,3 +16,5 @@ Error 8 "UserID is too long"
 
 Error 9 "Wrong SPI settings"
 
+Error 10 "Number of bytes can not be 0"
+
